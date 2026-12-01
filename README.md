@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Pseudocode for Project
 > Written by Nolan Kovacik & Collaborators
 > From <a href="http://learnmongodbthehardway.com/schema/theater/">this source</a>
